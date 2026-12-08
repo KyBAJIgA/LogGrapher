@@ -61,7 +61,7 @@ LogGrapher строит графики и сводку из родных лог�
 
 ## Сборка exe
 
-    pyinstaller --onefile --name LogGrapher loggrapher.py
+    py -m PyInstaller --onefile --name LogGrapher loggrapher.py
 
 `system_profile.py` должен лежать рядом с `loggrapher.py` в момент сборки —
 PyInstaller включит его в бандл автоматически. Готовый exe ищите в Releases;
