@@ -1,0 +1,18 @@
+# Логи и результаты работы (не публикуем телеметрию и отчёты)
+*.csv
+LogGrapher_*.png
+*.html
+*.jsonl
+system_profile.json
+
+# Исключение: скриншот для README публикуем
+!screenshot.png
+
+# Python
+__pycache__/
+*.pyc
+
+# Сборка PyInstaller
+build/
+dist/
+*.spec
